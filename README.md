@@ -49,4 +49,6 @@ public class Mora {
   | 30s Spanish | 82.4 | 99.53%   | 84.8    | 9 Aug 2026 |
   <!--Monkeytype-End-->
 
+  <sub>[Source](https://monkeytype.com/profile/mora39)</sub>
+
 </div>
