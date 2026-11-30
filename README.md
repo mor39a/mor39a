@@ -1,4 +1,5 @@
 ## Hi there 👋
+
 ### About me ✍️
 ```csharp
 public class Mora {
@@ -7,18 +8,22 @@ public class Mora {
   public string pronouns = "he/him";
   public string nationality = "Colombian";
   public string[] passions = {"Programming", "Climbing", "Volleyball", "Equitation", "Photograph"};
-  public string[] code = {"C#", "C++", "VBA"};
-  public string[] tools = {"Visual Studio", "Arduino", "Git", "GitHub", "Unity", "Gimp", "Blender", "Autocad"};
-  public string[] languages = {"Spanish (Native)", "English (A2)"};
-  public string training = "Self-taught developer | Cybersecurity Engineering student";
-  public string[] learning = {"Python", "Visual Studio Code"};
-  public string[] nextToLearn = {"Java", "Go"};
+  public string[] code = {"C#", "C++", "VBA", "Python"};
+  public string[] tools = {"Git", "GitHub", "Visual Studio", "Gimp", "VS Code", "Arduino", "Unity", "Blender", "Autocad"};
+  public string[] languages = {"Spanish (Native)", "English (B1)"};
+  public Dictionary<string, string[]> training = new() {
+      {"Education", new[] {"Self-taught developer", "Cybersecurity Engineering student"}},
+      {"Practice", new[] {"HTB"}},
+  };
+  public string[] learning = {"Typescript"};
+  public string[] nextToLearn = {"Go", "Rust", "Java"};
   public string[] workingOn = {
-    "[Active] Automating reports for my work (C# - WPF)",
-    "[Active] Personal Backup Manager (C# - WPF)",
+    "[Active] Live Voting Meeting Platform (C# - Blazor)",
+    "[Maintained] Bulk Event Registration Web App (C# - Blazor)",
+    "[Maintained] Automating reports for my work (C# - WPF)",
     "[Collaborator] RunCat365 (C# - Win32)",
-    "[On hold] Robot avoids obstacles on Arduino (C++ - Arduino)",
-    "[On hold] Portfolio (C# - Blazor)"
+    "[On hold] Personal Backup Manager (C# - WPF)",
+    "[On hold] Portfolio (C# - Blazor)",
   };
 }
 ```
