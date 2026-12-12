@@ -46,7 +46,17 @@ Dictionary<string, long> languageTotals = new();
 foreach (var repo in allRepos)
 {
     if (repo.Fork) continue;
+    if (repo.Owner.Type == AccountType.Organization)
+    {
+        var contributors = await client.Repository.GetAllContributors(repo.Id);
+        bool contributed = contributors.Any(contributor => 
+            string.Equals(contributor.Login, user.Login, StringComparison.OrdinalIgnoreCase));
+
+        if (!contributed) continue;
+    }
+
     Console.WriteLine("Watching \"" + (repo.Private ? new string('*', rnd.Next(8, 18)) : repo.Name) + "\" repo");
+    
     var languages = await client.Repository.GetAllLanguages(repo.Id);
     foreach (var lang in languages)
     {
